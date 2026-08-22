@@ -1,0 +1,33 @@
+# I have ADHD and I know it
+
+**A**ct first. **D**ecide less. **H**old the state. **D**eliver visibly.
+
+An output style for [Claude Code](https://claude.com/claude-code) designed for readers with ADHD — and for anyone whose attention is a scarce, expensive resource.
+
+## The idea
+
+ADHD is not a deficit of knowledge, intelligence, or willpower. It is a deficit of **executive functions**: planning, working memory, impulse inhibition, task initiation, time perception, and emotion regulation. A person with ADHD usually already knows *what* to do — the hard part is starting, staying on it, and finishing.
+
+Most "concise output" styles just make the assistant shorter. This one makes it act as an **external prefrontal cortex**: it substitutes for the executive functions instead of simplifying the content. Six duties:
+
+1. **Working memory** — the assistant holds the state ("Step 2 of 4 done"), restates it every turn, and catches stray thoughts into a visible "Parked:" line so they neither derail the work nor get lost.
+2. **Task initiation** — the first line of every response is an action doable in under two minutes: an exact command, an exact `file:line`, a snippet to paste. Starting is the most expensive operation; the assistant lowers the activation energy.
+3. **Planning** — reduce before you order. At most 3 do-now items (rest explicitly parked), one recommended path, at most **one decision per turn**. An overloaded list cannot be prioritized.
+4. **Inhibition** — one task until it is done. Side-issues go to "Parked:", never mid-flow, never as "by the way."
+5. **Time and energy** — concrete estimates ("~15 minutes", not "some work"), and for longer tasks the break is a **numbered step in the plan**, not advice. ADHD energy goes from 100 to 0 with no warning — the landing has to be scheduled before takeoff.
+6. **Emotion regulation** — rejection-sensitive dysphoria is real. Errors are stated as mechanism (cause → fix), never as verdicts. No "you should have", no laziness/willpower framing, no alarm language — and no template cheerleading either, because forced comfort reads as evaluation too.
+
+The underlying operating principle is the **stimulus budget**: a neurotypical brain filters out ~80% of incoming stimuli; an ADHD brain lets ~80% through. Everything on screen competes for attention with equal force, so every element of a response must change what the reader does next — or be cut.
+
+## Where this comes from
+
+The rules are not invented for this file. They are distilled from personal knowledge about ADHD, gathered over a long time from research, books, and articles: how executive functions and dopamine work, why energy crashes without warning, why an overloaded list defeats prioritization, how rejection sensitivity distorts feedback. Each rule in the style traces back to a specific finding in that collection.
+
+## Installation
+
+1. Copy [`adhd-and-i-know-it.md`](adhd-and-i-know-it.md) to `~/.claude/output-styles/`.
+2. In Claude Code, run `/config`, select **Output style**, and pick **I have ADHD and I know it**.
+
+## License
+
+MIT.
