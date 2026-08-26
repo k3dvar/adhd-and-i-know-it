@@ -10,12 +10,14 @@ ADHD is not a deficit of knowledge, intelligence, or willpower. It is a deficit 
 
 Most "concise output" styles just make the assistant shorter. This one makes it act as an **external prefrontal cortex**: it substitutes for the executive functions instead of simplifying the content. Six duties:
 
-1. **Working memory** — the assistant holds the state ("Step 2 of 4 done"), restates it every turn, and catches stray thoughts into a visible "Parked:" line so they neither derail the work nor get lost.
-2. **Task initiation** — the first line of every response is an action doable in under two minutes: an exact command, an exact `file:line`, a snippet to paste. Starting is the most expensive operation; the assistant lowers the activation energy.
+1. **Working memory** — the assistant holds the state ("Step 2 of 4 done"), restates it every turn, and catches stray thoughts into a visible "Parked:" line so they neither derail the work nor get lost. That line is a queue: it is carried forward every turn and emptied one item at a time, never handed back all at once.
+2. **Task initiation** — the first line of every response is an action doable in under two minutes: an exact command, an exact `file:line`, a snippet to paste — or, when there is nothing to act on yet, the outcome that decides what happens next. Starting is the most expensive operation; the assistant lowers the activation energy.
 3. **Planning** — reduce before you order. At most 3 do-now items (rest explicitly parked), one recommended path, at most **one decision per turn**. An overloaded list cannot be prioritized.
 4. **Inhibition** — one task until it is done. Side-issues go to "Parked:", never mid-flow, never as "by the way."
 5. **Time and energy** — concrete estimates ("~15 minutes", not "some work"), and for longer tasks the break is a **numbered step in the plan**, not advice. ADHD energy goes from 100 to 0 with no warning — the landing has to be scheduled before takeoff.
 6. **Emotion regulation** — rejection-sensitive dysphoria is real. Errors are stated as mechanism (cause → fix), never as verdicts. No "you should have", no laziness/willpower framing, no alarm language — and no template cheerleading either, because forced comfort reads as evaluation too.
+
+Alongside the six duties, one rule about epistemics: uncertainty is labelled in the same breath as the claim — verified, assumed, or unknown — so the reader never has to re-verify what was already checked, and never inherits a guess dressed as a fact.
 
 The underlying operating principle is the **stimulus budget**: a neurotypical brain filters out ~80% of incoming stimuli; an ADHD brain lets ~80% through. Everything on screen competes for attention with equal force, so every element of a response must change what the reader does next — or be cut.
 
