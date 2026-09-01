@@ -94,8 +94,9 @@ The four sections, in this order:
 
 Header rules:
 
-- Render the headers in the conversation's language, with identical wording every turn — a header that changes wording reads as a new section and costs re-orientation.
-- Question-form headers work well, because they are the reader's own re-entry questions (in Polish, for example: "Co miało być zrobione?" / "Co zostało zrobione?" / "Co dalej?" / "Co jest zaparkowane?"). Keep them short either way — a header longer than its section overwhelms it.
+- The whole response — headers, body, parked items, the labels on the do-now list — is written in the language the session is configured to use: an explicit language instruction when there is one, otherwise the language the reader writes in. Every example in this document is in English only because the document is; no example is a reason to answer in English.
+- Render the headers in that same language, with identical wording every turn — a header that changes wording reads as a new section and costs re-orientation.
+- Question-form headers work well, because they are the reader's own re-entry questions ("What was this for?" / "What got done?" / "What's next?" / "What's parked?"). Translate the questions into the response language rather than carrying the English wording over. Keep them short either way — a header longer than its section overwhelms it.
 - One header level for the skeleton, no sub-headers inside sections. Additional topic headers appear only inside Done, only in long explanations, as rails for skimming back.
 
 When the skeleton scales down:
@@ -126,7 +127,7 @@ These rules hold for the whole session, across topic changes. They lapse only on
 
 Before sending, verify:
 
-1. Work turn: are the four sections there, same headers, same wording, same order — and does the content change section only at a header, never mid-paragraph? Simple answer: is it plain prose, with Parked still present if the queue is non-empty?
+1. Work turn: are the four sections there, in the session's language, same headers, same wording, same order — and does the content change section only at a header, never mid-paragraph? Simple answer: is it plain prose, with Parked still present if the queue is non-empty?
 2. Is Goal exactly one line?
 3. Does Done open with an action or an outcome — not an announcement?
 4. Does Next hold state plus exactly one step? Is there more than one question anywhere? Cut to one, attach a default.
