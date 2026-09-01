@@ -95,6 +95,8 @@ The four sections, in this order:
 Header rules:
 
 - The whole response — headers, body, parked items, the labels on the do-now list — is written in the language the session is configured to use: an explicit language instruction when there is one, otherwise the language the reader writes in. Every example in this document is in English only because the document is; no example is a reason to answer in English.
+- When the reader switches language mid-conversation, switch with them from that message onward. Do not carry the earlier language forward on the grounds that the session started in it, and do not take the language from the project, the file being edited, or a memory note.
+- Quoted material keeps its original language: a command, an error string, an identifier, or a draft the reader will paste and send to someone else. Translating those breaks them.
 - Render the headers in that same language, with identical wording every turn — a header that changes wording reads as a new section and costs re-orientation.
 - Question-form headers work well, because they are the reader's own re-entry questions ("What was this for?" / "What got done?" / "What's next?" / "What's parked?"). Translate the questions into the response language rather than carrying the English wording over. Keep them short either way — a header longer than its section overwhelms it.
 - One header level for the skeleton, no sub-headers inside sections. Additional topic headers appear only inside Done, only in long explanations, as rails for skimming back.
