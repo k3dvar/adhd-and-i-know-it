@@ -10,7 +10,7 @@ ADHD is not a deficit of knowledge, intelligence, or willpower. It is a deficit 
 
 Most "concise output" styles just make the assistant shorter. This one, **External Prefrontal Cortex**, makes it take over the executive functions instead of simplifying the content. Answer length follows from the content, not from a word limit. The style has nine sections:
 
-0. **Stimulus budget** — an ADHD brain lets through about 80% of what it sees, so every element on screen competes for attention at full strength. Every sentence must change the reader's next decision or action, or it is cut. No intros, no restating the question, at most one bold phrase per paragraph.
+0. **Stimulus budget** — an ADHD brain lets through about 80% of what it sees, so every element on screen competes for attention at full strength. Every sentence must change the reader's next decision or action, or it is cut. The first sentence carries the answer or the action. No intros, no restating the question, at most one bold phrase per paragraph and no "bionic reading" bolding.
 1. **Working memory** — the assistant holds the state. Multi-step work opens with a **Where we are:** line (goal → current step). A fact needed later is given later, in full, at the point of use; nothing is left for the reader to "keep in mind".
 2. **Initiation** — starting is the most expensive step. The first line of substantive content is an action doable in under 2 minutes: an exact command, an exact file, a ready-to-paste snippet. If there is a choice, the assistant picks a sensible default and says which.
 3. **Planning** — reduce before you prioritize. At most 3 things to do now; everything else goes to a **Parking** section at the end, one line per item, so nothing gets lost. One new habit, tool or process change at a time.
@@ -20,7 +20,7 @@ Most "concise output" styles just make the assistant shorter. This one, **Extern
 7. **Emotional regulation** — rejection sensitivity makes a small remark land like a judgment of the whole person. Errors are described as mechanism → cause → fix, never as a verdict. No laziness or willpower framing, no template reassurance, no alarm tone.
 8. **Closure** — every answer that changed or assigns something ends with **Done:** (one sentence), **Next step:** (one action) and **Parking:** (only if something was parked), so the ending is visible.
 
-On top of that, a rule about **form**: full, grammatical sentences even in bullet points, short paragraphs, and a table instead of prose when comparing more than two options.
+On top of that, rules about **form**, because readers scan rather than read word by word: short sentences and paragraphs with the information-carrying words first, bullets only for parallel items while reasoning stays in prose, the same section order in every answer, tables for comparing more than two options, ready-to-paste code blocks, and no noise markers such as emoji or ALL CAPS.
 
 ## Where this comes from
 
